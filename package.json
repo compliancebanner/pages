@@ -1,7 +1,6 @@
 {
   "name": "@compliancebanner/pages",
   "version": "0.1.0",
-  "private": true,
   "description": "Embed ComplianceBanner privacy policy, accessibility statement, and DSAR form pages in your site",
   "type": "module",
   "main": "./src/index.js",
@@ -24,5 +23,16 @@
     "LICENSE",
     "README.md"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/compliancebanner/pages.git"
+  },
+  "bugs": {
+    "url": "https://github.com/compliancebanner/pages/issues"
+  },
+  "homepage": "https://github.com/compliancebanner/pages#readme",
+  "publishConfig": {
+    "access": "public"
+  }
 }
